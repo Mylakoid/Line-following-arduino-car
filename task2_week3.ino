@@ -6,8 +6,6 @@
 #include <LiquidCrystal.h>
 #include <math.h>
 
-// settings - change these to tune the car
-
 // driving
 #define FLIP_DIRECTION 0       // set 1 if the car drives BACKWARDS when it should go forward
 #define SWAP_SIDES 0           // set 1 if the car turns the WRONG way
